@@ -1,0 +1,8 @@
+My Farm Hallow - third-party credits
+
+UI art (panels, buttons, tabs, ribbon, arrow and check icons in Assets/Resources/UIKit):
+  "Racing UI Kit" by Ville Seppanen, licensed under CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: individual pieces cut from the PSD, resized, and brightness-adjusted for button hover/pressed states.
+
+3D models: POLYGON Farm by Synty Studios (see the Synty licence that came with the pack).

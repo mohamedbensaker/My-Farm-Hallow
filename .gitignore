@@ -1,0 +1,58 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/SceneBackups/
+/_import/
+/Claude outputs/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vsconfig
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# Third-party paid / licensed assets (import them yourself, see README)
+/Assets/PolygonFarm/
+/Assets/PolygonFarm.meta
+/Assets/Imported Assets/
+/Assets/Imported Assets.meta
+/Assets/Resources/Synty/
+/Assets/Resources/Synty.meta
+/Assets/Animations/
+/Assets/Animations.meta
+
+# Unity template leftovers
+/Assets/TutorialInfo/
+/Assets/TutorialInfo.meta
+/Assets/Readme.asset
+/Assets/Readme.asset.meta
